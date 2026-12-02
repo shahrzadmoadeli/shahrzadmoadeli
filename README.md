@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hej, I'm Shahrzad ✨
 
-<!--
-**shahrzadmoadeli/shahrzadmoadeli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**I analyze numbers and people at HB Funds**, an investment firm based in Stockholm, investing globally.
 
-Here are some ideas to get you started:
+I create at [Nordic Finance Girl](https://www.instagram.com/nordicfinancegirl/), where I decode investing in the Nordics and share what I learn. I'm City Leader for Nova Stockholm, a community of 2,000+ top talent across tech, finance and marketing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Business law degree, finance career and a soft spot for Ogilvy-era marketing. Now learning to build with AI and sharing the creative things I make along the way.
+
+---
+
+## Currently
+
+- Building [Nordic Finance Girl](https://www.instagram.com/nordicfinancegirl/): contrarian thinking about investing, money and careers for ambitious people in the Nordics
+- Experimenting with AI: prompts, workflows and builds for marketing and finance
+- Hosting dinners in Stockholm for creators, contrarian thinkers and C-level leaders
+
+---
+
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/nordicfinancegirl/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahrzadmoadeli/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/shahrzadmoadeli)
