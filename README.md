@@ -10,7 +10,7 @@ Business law degree, finance career and a soft spot for Ogilvy-era marketing. No
 
 ## Currently
 
-- Building [Nordic Finance Girl](https://www.instagram.com/nordicfinancegirl/): contrarian thinking about investing, money and careers for ambitious people in the Nordics
+- Building [Nordic Finance Girl](https://www.instagram.com/nordicfinancegirl/): contrarian thinking about investing, psychology and careers for ambitious people in the Nordics
 - Experimenting with AI: prompts, workflows and builds for marketing and finance
 - Hosting dinners in Stockholm for creators, contrarian thinkers and C-level leaders
 - Personal fun projects to read more, do more strength training and enjoy good mental health (lol)
