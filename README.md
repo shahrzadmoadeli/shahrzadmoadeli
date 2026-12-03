@@ -20,3 +20,5 @@ Business law degree, finance career and a soft spot for Ogilvy-era marketing. No
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/nordicfinancegirl/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahrzadmoadeli/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/shahrzadmoadeli)
+
+<img width="384" height="261" alt="dog-toller cutout github" src="https://github.com/user-attachments/assets/fc5e7cc6-09c0-422c-8143-f02f8f85ebe3" />
